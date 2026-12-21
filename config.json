@@ -1,0 +1,43 @@
+{
+  "_": "Généré par n8n depuis l’onglet Parametres du classeur de la commune. Ne pas modifier ici : ce serait écrasé.",
+  "adresses": {
+    "application": "https://pav-collecte.github.io/pav-orange/",
+    "meteo": "https://pav-collecte.github.io/pav-orange/meteo/",
+    "referentiel": "meteo/donnees.json"
+  },
+  "commune": {
+    "codeInsee": "84087",
+    "codePostal": "84100",
+    "departement": "84",
+    "email": "accueil.guichet@ville-orange.fr",
+    "logo": "logo.png",
+    "logoDrive": "https://drive.google.com/file/d/15_W7cl5gA33Fok061jTjag9zQySC78wl/view",
+    "maire": "Jean-Dominique ARTAUD",
+    "nom": "Orange",
+    "prefixeCode": "ORAE",
+    "siteMairie": "https://www.ville-orange.fr/",
+    "telephone": "04 90 51 41 41"
+  },
+  "depot": {
+    "endpoint": "https://n8n.srv1040760.hstgr.cloud/webhook/pav-photo"
+  },
+  "mentions": {
+    "source": "classeur de la commune, feuilles Référentiel et Observations"
+  },
+  "photos": {
+    "hebergeur": "google-drive",
+    "vignette": "https://drive.google.com/thumbnail?id={id}&sz=w{largeur}",
+    "vue": "https://drive.google.com/file/d/{id}/view"
+  },
+  "terrain": {
+    "alerteJours": 2,
+    "precisionMaxM": 30,
+    "rayonM": 100
+  },
+  "meteo": {
+    "seuilGrandeVille": 200
+  },
+  "avis": {
+    "apresEnvois": 10
+  }
+}
